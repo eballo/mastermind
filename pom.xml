@@ -16,7 +16,7 @@
         <java.version>17</java.version>
         <maven.compiler.release>17</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <spring-boot.version>4.2.0</spring-boot.version>
+        <spring-boot.version>4.2.1</spring-boot.version>
         <!-- Patched versions ahead of the Spring Boot BOM; drop once Boot ships them -->
         <tomcat.version>11.0.30</tomcat.version>
         <jackson-bom.version>3.3.1</jackson-bom.version>
